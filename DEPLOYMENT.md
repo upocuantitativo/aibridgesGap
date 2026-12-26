@@ -24,9 +24,6 @@ git branch -M main
 git push -u origin main
 ```
 
-You will be prompted for credentials:
-- **Username**: upocuantitativo
-- **Password**: 1234uiOP$
 
 > **Note**: GitHub no longer accepts passwords for git operations. You need to create a Personal Access Token (PAT):
 > 1. Go to https://github.com/settings/tokens
@@ -59,8 +56,6 @@ npm run deploy
 
 ## Login Credentials
 
-**Username**: upocuantitativo
-**Password**: 1234uiOP$
 
 ## Updating the Application
 

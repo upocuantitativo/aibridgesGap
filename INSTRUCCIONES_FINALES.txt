@@ -27,7 +27,7 @@ PRÓXIMOS PASOS PARA SUBIR A GITHUB:
 
    Cuando te pida credenciales:
    - Username: upocuantitativo
-   - Password: [PEGA AQUÍ EL TOKEN QUE COPIASTE, NO LA CONTRASEÑA 1234uiOP$]
+   - Password: [PEGA AQUÍ EL TOKEN QUE COPIASTE, NO LA CONTRASEÑA DE LA CUENTA]
 
 3. HABILITAR GITHUB PAGES:
 
@@ -43,8 +43,6 @@ PRÓXIMOS PASOS PARA SUBIR A GITHUB:
    https://upocuantitativo.github.io/aibridgesGap/
 
    Credenciales de acceso:
-   - Usuario: upocuantitativo
-   - Contraseña: 1234uiOP$
 
 ========================================
 CARACTERÍSTICAS DE LA APLICACIÓN

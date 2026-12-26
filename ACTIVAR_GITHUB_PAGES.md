@@ -23,8 +23,6 @@ La página https://upocuantitativo.github.io/aibridgesGap/ no se visualiza porqu
 ### Paso 4: Accede a la página
 Después de que el workflow complete:
 - URL: https://upocuantitativo.github.io/aibridgesGap/
-- Usuario: `upocuantitativo`
-- Contraseña: `1234uiOP$`
 
 ---
 
@@ -75,7 +73,6 @@ Después de que el workflow complete:
 - [ ] Cambiar Source a "GitHub Actions"
 - [ ] Esperar que el workflow en Actions termine (verde ✓)
 - [ ] Acceder a https://upocuantitativo.github.io/aibridgesGap/
-- [ ] Login con upocuantitativo / 1234uiOP$
 
 ---
 
